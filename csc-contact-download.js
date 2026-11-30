@@ -10,8 +10,9 @@
     ru: { title: 'Форма запроса на лекарства', desc: 'Чтобы запросить лекарства, скачайте форму ниже, заполните её, поставьте печать и подпись и отправьте на info@csc-tr.com.', btn: 'Скачать форму (Word)' },
     kz: { title: 'Дәрі сұрау формасы', desc: 'Дәрі сұрау үшін төмендегі форманы жүктеп алыңыз, толтырыңыз, мөр мен қолыңызды қойып, info@csc-tr.com мекенжайына жіберіңіз.', btn: 'Форманы жүктеу (Word)' },
     az: { title: 'Dərman Sifariş Formu', desc: 'Dərman sifariş etmək üçün aşağıdakı formu yükləyin, doldurun, möhür və imza qoyub info@csc-tr.com ünvanına göndərin.', btn: 'Formu Yüklə (Word)' },
+    ar: { title: 'نموذج طلب الأدوية', desc: 'لطلب الأدوية، نزّل النموذج أدناه، واملأه، واختمه ووقّعه، ثم أرسله إلى info@csc-tr.com.', btn: 'تنزيل النموذج (Word)' },
   };
-  function lang() { var m = location.pathname.match(/^\/(tr|ru|kz|az)(\/|$)/); if (m) return m[1]; if (/^#\//.test(location.hash)) { try { var l = localStorage.getItem(KEY); return TXT[l] ? l : 'en'; } catch (e) { return 'en'; } } return 'en'; }
+  function lang() { var m = location.pathname.match(/^\/(tr|ru|kz|az|ar)(\/|$)/); if (m) return m[1]; if (/^#\//.test(location.hash)) { try { var l = localStorage.getItem(KEY); return TXT[l] ? l : 'en'; } catch (e) { return 'en'; } } return 'en'; }
   function onContact() { return /\/iletisim\/?$/.test(location.pathname) || (location.hash || '').indexOf('iletisim') > -1; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 

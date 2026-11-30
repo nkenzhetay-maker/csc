@@ -4,4 +4,5 @@
 /ru/blog/*        /app-shell.html  200
 /kz/blog/*        /app-shell.html  200
 /az/blog/*        /app-shell.html  200
+/ar/blog/*        /app-shell.html  200
 /*                /app-shell.html  404
