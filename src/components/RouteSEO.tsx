@@ -20,7 +20,7 @@ export default function RouteSEO() {
     if (key === 'home') {
       input.jsonLd = {
         '@context': 'https://schema.org', '@type': 'WebSite', name: 'CSC Global', url: 'https://csc-tr.com/',
-        inLanguage: ['en', 'tr', 'ru', 'kk', 'az'],
+        inLanguage: ['en', 'tr', 'ru', 'kk', 'az', 'ar'],
       };
     }
   } else {

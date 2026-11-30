@@ -12,8 +12,8 @@ const { chromium } = (await import(PW)).default;
 const DIST = path.resolve('dist');
 const SITE = 'https://csc-tr.com';
 const PORT = 4690;
-const LANGS = ['en', 'tr', 'ru', 'kz', 'az'];
-const HREFLANG = { en: 'en', tr: 'tr', ru: 'ru', kz: 'kk', az: 'az' };
+const LANGS = ['en', 'tr', 'ru', 'kz', 'az', 'ar'];
+const HREFLANG = { en: 'en', tr: 'tr', ru: 'ru', kz: 'kk', az: 'az', ar: 'ar' };
 const withLang = (p, l) => (l === 'en' ? p : p === '/' ? `/${l}` : `/${l}${p}`);
 const STATIC = ['/', '/urunler', '/urunler/ilac', '/urunler/gida-takviyeleri', '/urunler/tibbi-sarf-malzemeleri',
   '/urunler/hasta-bebek-bezleri', '/urunler/tibbi-cihazlar', '/urunler/tibbi-testler', '/hizmetler', '/subeler',

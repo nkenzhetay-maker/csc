@@ -3,13 +3,13 @@
 import { useCallback } from 'react';
 import { Link as RRLink, useLocation, useNavigate as useRRNavigate, type LinkProps, type NavigateOptions } from 'react-router-dom';
 
-export const LANGS = ['en', 'tr', 'ru', 'kz', 'az'] as const;
+export const LANGS = ['en', 'tr', 'ru', 'kz', 'az', 'ar'] as const;
 export type Lang = (typeof LANGS)[number];
-const PREFIXED: readonly string[] = ['tr', 'ru', 'kz', 'az'];
+const PREFIXED: readonly string[] = ['tr', 'ru', 'kz', 'az', 'ar'];
 
 export const SITE = 'https://csc-tr.com';
-export const HREFLANG: Record<Lang, string> = { en: 'en', tr: 'tr', ru: 'ru', kz: 'kk', az: 'az' };
-export const OG_LOCALE: Record<Lang, string> = { en: 'en_US', tr: 'tr_TR', ru: 'ru_RU', kz: 'kk_KZ', az: 'az_AZ' };
+export const HREFLANG: Record<Lang, string> = { en: 'en', tr: 'tr', ru: 'ru', kz: 'kk', az: 'az', ar: 'ar' };
+export const OG_LOCALE: Record<Lang, string> = { en: 'en_US', tr: 'tr_TR', ru: 'ru_RU', kz: 'kk_KZ', az: 'az_AZ', ar: 'ar_SA' };
 
 /** '/ru/blog' → { lang: 'ru', rest: '/blog' } ; '/blog' → { lang: 'en', rest: '/blog' } */
 export function splitLang(pathname: string): { lang: Lang; rest: string } {

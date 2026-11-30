@@ -45,11 +45,14 @@ export function fetchBlog(): Promise<BlogEntry[] | null> {
       .select('id, kategori, tarih, okuma_suresi, gorsel, icerik')
       .eq('yayinda', true).order('tarih', { ascending: false }).order('id', { ascending: false });
     if (error) throw error;
+    // Veritabanında Arapçası henüz olmayan yazılar için sitedeki Arapça çeviri kullanılır.
+    const { blogAr } = await import('../data/blogAr');
     return (data as BlogRow[]).map(r => {
       // Eksik dil varsa Türkçe (yoksa İngilizce) metne düş — sayfa boş kalmasın.
       const base = r.icerik.tr ?? r.icerik.en!;
+      if (!r.icerik.ar?.title && blogAr[r.id]) r.icerik.ar = blogAr[r.id];
       const t = {} as Record<Lang, BlogText>;
-      for (const l of ['en', 'tr', 'ru', 'kz', 'az'] as Lang[]) t[l] = r.icerik[l]?.title ? r.icerik[l]! : base;
+      for (const l of ['en', 'tr', 'ru', 'kz', 'az', 'ar'] as Lang[]) t[l] = r.icerik[l]?.title ? r.icerik[l]! : base;
       return { id: r.id, category: r.kategori, date: r.tarih, readTime: String(r.okuma_suresi), image: r.gorsel, t };
     });
   })().catch(() => { blogPromise = null; return null; });

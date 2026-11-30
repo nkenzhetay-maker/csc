@@ -100,7 +100,7 @@ export default function HeroSection() {
       {/* Temperature */}
       <div className="absolute bottom-8 left-6 md:left-10 z-[4] flex items-center gap-3">
         <span className="w-1.5 h-1.5 rounded-full bg-[#64B5F6] animate-pulse-dot" />
-        <span className="font-mono text-xs text-white/50">2-8°C | Cold Chain</span>
+        <span className="font-mono text-xs text-white/50">{t('hero.badge.cold')}</span>
       </div>
 
       {/* Main Content — ALWAYS VISIBLE with CSS animation */}
@@ -147,13 +147,13 @@ export default function HeroSection() {
           style={{ animation: 'fadeInUp 0.8s ease-out 1.0s both' }}
         >
           <span className="flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#00A86B]" /> 5.000+ Eczane
+            <span className="w-1.5 h-1.5 rounded-full bg-[#00A86B]" /> {t('hero.badge.pharmacies')}
           </span>
           <span className="flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#00A86B]" /> GDP Uyumlu
+            <span className="w-1.5 h-1.5 rounded-full bg-[#00A86B]" /> {t('hero.badge.gdp')}
           </span>
           <span className="flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#00A86B]" /> 2-8°C Soğuk Zincir
+            <span className="w-1.5 h-1.5 rounded-full bg-[#00A86B]" /> {t('hero.badge.cold')}
           </span>
         </div>
       </div>

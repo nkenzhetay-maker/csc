@@ -1,11 +1,10 @@
 // Yeni, doğrulanmış kaynaklı makaleler (2026-09). Her makale kaynağını belirtir.
-import type { Lang } from './productI18n';
-import type { BlogText, BlogEntry } from './blogContent';
+import type { PostTexts, RawBlogEntry } from './blogContent';
 
 // Yeni, doğrulanmış kaynaklı makaleler (Eylül 2026). Tüm rakam ve tarihler resmi/güvenilir kaynaklarla teyit edildi.
 
 /* 7) KAZAKİSTAN — İlaçların zorunlu markalanması (Data Matrix) ve ithalat kuralları */
-const newPost1: Record<Lang, BlogText> = {
+const newPost1: PostTexts = {
   tr: {
     title: 'Kazakistan\'da İlaç Markalama Zorunluluğu: İthalatçılar İçin Kurallar',
     excerpt: 'Kazakistan\'da 1 Temmuz 2024\'ten bu yana tüm ilaçların Data Matrix koduyla markalanması zorunlu. İthalatta kodun nerede uygulanacağı ve EAEU sınır bildirimi kuralları.',
@@ -59,7 +58,7 @@ const newPost1: Record<Lang, BlogText> = {
 };
 
 /* 8) KAZAKİSTAN — Yeni Vergi Kanunu: ilaç ve tıbbi cihazlarda KDV */
-const newPost2: Record<Lang, BlogText> = {
+const newPost2: PostTexts = {
   tr: {
     title: 'Kazakistan\'da Yeni Vergi Kanunu: İlaçlarda KDV 2026\'da %5, 2027\'de %10',
     excerpt: '1 Ocak 2026\'da yürürlüğe giren yeni Vergi Kanunu ile standart KDV yüzde 16\'ya çıktı. İlaç ve tıbbi cihazlarda indirimli oran 2027\'de yüzde 10\'a yükseliyor.',
@@ -113,7 +112,7 @@ const newPost2: Record<Lang, BlogText> = {
 };
 
 /* 9) TÜRKİYE — Beşeri Tıbbi Ürünler Ruhsatlandırma Yönetmeliği 2025 değişiklikleri */
-const newPost3: Record<Lang, BlogText> = {
+const newPost3: PostTexts = {
   tr: {
     title: 'Ruhsatlandırma Yönetmeliğinde 2025 Değişiklikleri: Yeni Kritik Tarih 1 Ocak 2027',
     excerpt: 'Beşeri Tıbbi Ürünler Ruhsatlandırma Yönetmeliği 2025\'te iki kez değişti. Radyofarmasötik, alerjen ürün ve klinik araştırma geçiş süreleri 1 Ocak 2027\'ye uzatıldı.',
@@ -167,7 +166,7 @@ const newPost3: Record<Lang, BlogText> = {
 };
 
 /* 10) AZERBAYCAN — Tarif (Fiyat) Konseyi azami ilaç fiyatları ve referans ülkeler */
-const newPost4: Record<Lang, BlogText> = {
+const newPost4: PostTexts = {
   tr: {
     title: 'Azerbaycan\'da İlaç Fiyatları: Tarif Konseyi Azami Fiyatları ve Referans Ülkeler',
     excerpt: 'Azerbaycan\'da devlet kaydındaki ilaçların toptan ve perakende azami fiyatlarını Tarif (Fiyat) Konseyi belirliyor. Türkiye, 10 referans ülkeden biri.',
@@ -220,7 +219,7 @@ const newPost4: Record<Lang, BlogText> = {
   },
 };
 
-const newPost11: Record<Lang, BlogText> = {
+const newPost11: PostTexts = {
   tr: {
     title: 'Kazakistan 1 MRP\'nin Altındaki İlaçları Devlet Fiyat Düzenlemesinden Çıkardı',
     excerpt: 'Kazakistan Sağlık Bakanlığı\'nın 4 Eylül 2026 tarihli ve 105 sayılı emriyle fiyatı 1 MRP\'ye (4.325 tenge) kadar olan ilaçlar serbest fiyatlamaya geçti; düzenlemeye tabi liste 3.039\'dan 1.827 kaleme indi.',
@@ -278,7 +277,7 @@ const newPost11: Record<Lang, BlogText> = {
   },
 };
 
-const newPost12: Record<Lang, BlogText> = {
+const newPost12: PostTexts = {
   tr: {
     title: 'AEB\'de Tıbbi Cihazların Ulusal Kurallarla Kaydı 2027 Sonuna Kadar Uzatıldı',
     excerpt: 'AEB ülkeleri 29 Aralık 2025\'te imzaladıkları protokolle tıbbi cihazların ulusal mevzuata göre kaydı için başvuru süresini 31 Aralık 2027\'ye, yeniden kayıt ve dosya değişiklikleri için süreyi 31 Aralık 2028\'e uzattı.',
@@ -336,7 +335,7 @@ const newPost12: Record<Lang, BlogText> = {
   },
 };
 
-const newPost13: Record<Lang, BlogText> = {
+const newPost13: PostTexts = {
   tr: {
     title: 'Türkiye\'de Tıbbi Bitki Çayları ve Aromaterapötik Ürünler Artık Yalnızca Eczanede',
     excerpt: '2 Temmuz 2026 tarihli ve 33298 sayılı Resmî Gazete\'de yayımlanan TİTCK yönetmelikleriyle tıbbi bitki çayları ve aromaterapötik ürünler ruhsat ve karekodlu takip kapsamına alındı; özel tıbbi amaçlı gıdalarda ruhsat geçiş süresi 1 Temmuz 2027\'ye uzatıldı.',
@@ -394,7 +393,7 @@ const newPost13: Record<Lang, BlogText> = {
   },
 };
 
-const newBlogEntries2: BlogEntry[] = [
+const newBlogEntries2: RawBlogEntry[] = [
   { id: 11, category: 'regulations', date: '2026-09-26', readTime: '4', image: '/blog/11.jpg', t: newPost11 },
   { id: 12, category: 'regulations', date: '2026-09-25', readTime: '5', image: '/blog/12.jpg', t: newPost12 },
   { id: 13, category: 'regulations', date: '2026-09-24', readTime: '5', image: '/blog/13.jpg', t: newPost13 },
@@ -403,7 +402,7 @@ const newBlogEntries2: BlogEntry[] = [
 // Yeni, doğrulanmış kaynaklı istatistik/trend makaleleri (Ekim 2026). Tüm rakamlar resmi veya güvenilir kaynaklarla teyit edildi.
 
 /* 14) TÜRKİYE — İlaç pazarı 2025: değer, yerli üretim, ihracat (İEİS) */
-const newPost14: Record<Lang, BlogText> = {
+const newPost14: PostTexts = {
   tr: {
     title: 'Türkiye İlaç Pazarı 2025: 430,8 Milyar TL ve 2,51 Milyar Dolar İhracat',
     excerpt: 'İEİS verilerine göre Türkiye ilaç pazarı 2025\'te değerde %32,7 büyüyerek 430,8 milyar TL\'ye ulaştı; ilaç ihracatı %9,3 artışla 2,51 milyar dolar oldu. Yerli üretim, ithalat ve biyobenzer rakamları.',
@@ -457,7 +456,7 @@ const newPost14: Record<Lang, BlogText> = {
 };
 
 /* 15) KAZAKİSTAN — Yerli ilaç üretimi ve yerli payı (Sağlık Bakanlığı verileri) */
-const newPost15: Record<Lang, BlogText> = {
+const newPost15: PostTexts = {
   tr: {
     title: 'Kazakistan\'da Yerli İlaç Üretimi 191,1 Milyar Tengeye Ulaştı',
     excerpt: 'Kazakistan\'da farmasötik üretim 2025\'te %8,7 artışla 191,1 milyar tenge oldu. Yerli ürünlerin payı kutu bazında %40\'a ulaştı, değer bazında ise %16\'da kaldı; hedef 2029\'a kadar %50.',
@@ -511,7 +510,7 @@ const newPost15: Record<Lang, BlogText> = {
 };
 
 /* 16) KÜRESEL — FDA 2025 yeni ilaç onayları (CDER resmi raporu) */
-const newPost16: Record<Lang, BlogText> = {
+const newPost16: PostTexts = {
   tr: {
     title: 'FDA 2025\'te 46 Yeni İlaç Onayladı: Yarısı Nadir Hastalıklar İçin',
     excerpt: 'ABD FDA\'nın ilaç merkezi CDER, 2025\'te 46 yeni ilaç onayladı; bunların %43\'ü sınıfının ilki, %50\'si yetim ilaç statüsünde. Aynı yıl 18 biyobenzer de onaylandı.',
@@ -565,7 +564,7 @@ const newPost16: Record<Lang, BlogText> = {
 };
 
 /* 17) KÜRESEL — IQVIA: 2030'a kadar küresel ilaç harcaması görünümü */
-const newPost17: Record<Lang, BlogText> = {
+const newPost17: PostTexts = {
   tr: {
     title: 'IQVIA: Küresel İlaç Harcaması 2030\'da 2,6 Trilyon Doları Aşacak',
     excerpt: 'IQVIA Institute\'un 2026 raporuna göre küresel ilaç harcaması yılda %5–8 artarak 2030\'da 2,6 trilyon doları aşacak. Büyümenin motorları onkoloji, immünoloji, diyabet ve obezite.',
@@ -618,14 +617,14 @@ const newPost17: Record<Lang, BlogText> = {
   },
 };
 
-const newBlogEntries3: BlogEntry[] = [
+const newBlogEntries3: RawBlogEntry[] = [
   { id: 14, category: 'stats', date: '2026-10-03', readTime: '5', image: '/blog/14.jpg', t: newPost14 },
   { id: 15, category: 'stats', date: '2026-10-02', readTime: '5', image: '/blog/15.jpg', t: newPost15 },
   { id: 16, category: 'trends', date: '2026-09-30', readTime: '5', image: '/blog/16.jpg', t: newPost16 },
   { id: 17, category: 'trends', date: '2026-09-29', readTime: '5', image: '/blog/17.jpg', t: newPost17 },
 ];
 
-const newPost18: Record<Lang, BlogText> = {
+const newPost18: PostTexts = {
   tr: {
     title: 'Türkiye\'den İlaç İhracatı İçin Gerekli Belgeler Rehberi',
     excerpt: 'Türkiye\'den ilaç ihracatı için hangi belgeler gerekir? CPP, Serbest Satış Sertifikası, parti sertifikası ve İTS ihracat bildirimi kaynaklarıyla.',
@@ -683,7 +682,7 @@ const newPost18: Record<Lang, BlogText> = {
   },
 };
 
-const newPost19: Record<Lang, BlogText> = {
+const newPost19: PostTexts = {
   tr: {
     title: '2-8°C Soğuk Zincir İlaç Taşımacılığında GDP Kuralları',
     excerpt: '2-8°C soğuk zincirde ilaç nasıl taşınır? DSÖ ve AB GDP kurallarına göre sıcaklık haritalaması, nitelikli ambalaj, kalibre izleme ve sapma yönetimi.',
@@ -741,7 +740,7 @@ const newPost19: Record<Lang, BlogText> = {
   },
 };
 
-const newPost20: Record<Lang, BlogText> = {
+const newPost20: PostTexts = {
   tr: {
     title: 'İlaç İhracatında Incoterms 2020: EXW, FCA, CIP mi DAP mı?',
     excerpt: 'İlaç ihracatında hangi Incoterms 2020 kuralı seçilmeli? EXW, FCA, CPT/CIP ve DAP/DDP\'nin riskleri ile Kazakistan ve Azerbaycan için ICC notları.',
@@ -799,7 +798,7 @@ const newPost20: Record<Lang, BlogText> = {
   },
 };
 
-const newPost21: Record<Lang, BlogText> = {
+const newPost21: PostTexts = {
   tr: {
     title: 'Kazakistan\'a İlaç İthalatı Nasıl Yapılır? Temel Kurallar',
     excerpt: 'Kazakistan\'a ilaç ithalatı nasıl yapılır? Sağlık Kodeksi\'ne göre tescil şartı, kimlerin ithalat yapabileceği ve tescilsiz ürünler için istisnalar.',
@@ -857,14 +856,14 @@ const newPost21: Record<Lang, BlogText> = {
   },
 };
 
-const newBlogEntries4: BlogEntry[] = [
+const newBlogEntries4: RawBlogEntry[] = [
   { id: 18, category: 'regulations', date: '2026-10-11', readTime: '6', image: '/blog/18.jpg', t: newPost18 },
   { id: 19, category: 'regulations', date: '2026-10-12', readTime: '6', image: '/blog/19.jpg', t: newPost19 },
   { id: 20, category: 'regulations', date: '2026-10-13', readTime: '6', image: '/blog/20.jpg', t: newPost20 },
   { id: 21, category: 'regulations', date: '2026-10-14', readTime: '6', image: '/blog/21.jpg', t: newPost21 },
 ];
 
-const newPost22: Record<Lang, BlogText> = {
+const newPost22: PostTexts = {
   tr: {
     title: 'Kazakistan, Azerbaycan ve Özbekistan\'da kanser ilaçlarına erişim ve karşılanabilirlik: karşılaştırmalı kanıt derlemesi',
     excerpt: 'GLOBOCAN 2024 kanser yükü, onkoloji ilaçlarının finansmanı ve doğrulanmış fiyat-erişim kanıtları: Kazakistan, Azerbaycan ve Özbekistan karşılaştırması.',
@@ -952,7 +951,7 @@ const newPost22: Record<Lang, BlogText> = {
   },
 };
 
-const newPost23: Record<Lang, BlogText> = {
+const newPost23: PostTexts = {
   tr: {
     title: 'Onkolojide jenerik ve biyobenzer ilaçlar: Orta Asya\'da ihtiyaç ve fırsat var mı?',
     excerpt: 'Jenerik ve biyobenzer kanser ilaçlarının fiyatlara etkisi, AEB ve Özbekistan ruhsat yolları ve Orta Asya\'daki karşılanmamış ihtiyaç üzerine kanıt derlemesi.',
@@ -1040,12 +1039,12 @@ const newPost23: Record<Lang, BlogText> = {
   },
 };
 
-const newBlogEntries5: BlogEntry[] = [
+const newBlogEntries5: RawBlogEntry[] = [
   { id: 22, category: 'stats', date: '2026-10-14', readTime: '9', image: '/blog/22.jpg', t: newPost22 },
   { id: 23, category: 'trends', date: '2026-10-14', readTime: '8', image: '/blog/23.jpg', t: newPost23 },
 ];
 
-const newPost24: Record<Lang, BlogText> = {
+const newPost24: PostTexts = {
   tr: { title: 'Kazakistan, Azerbaycan ve Özbekistan\'da hangi ilaç gruplarına talep var? İthalat verileriyle analiz', excerpt: 'UN Comtrade ve IQVIA verilerine göre üç ülkede ilaç talebinin merkezinde genel reçeteli ilaçlar var; onkoloji ise yalnızca Kazakistan\'da değer olarak öne çıkıyor.', content: [
     'Özet — Bu çalışma Kazakistan, Azerbaycan ve Özbekistan\'da talebin hangi ilaç gruplarında yoğunlaştığını ve kanser ilaçlarının bu tablodaki yerini inceliyor. Bulgulara göre üç ülkede de talebin merkezinde genel reçeteli ilaçlar, antibiyotikler ve vitaminler var. Onkoloji, hacim olarak talebin merkezinde değil. Değer olarak yalnızca Kazakistan\'da, devlet alım kanalında üst sıralarda yer alıyor. Azerbaycan ve Özbekistan\'da ise ölçülebilir büyük bir pazardan çok karşılanmamış bir ihtiyaç alanı görünümünde [1][3].',
     'Yöntem — Üç ülkenin 2023–2025 ilaç ithalatı, UN Comtrade\'in gümrük tarife (HS) kodu bazındaki verileriyle incelendi; rakamlar ithalatçı ülkenin beyanına dayanıyor [1]. Pazar büyüklüğü, satış kanalı ve en çok satan markalar için IQVIA\'nın Nisan 2026 tarihli kamuya açık Avrasya verileri kullanıldı [3]. Türkiye\'nin ilaç ihracatı için İEİS raporlarına başvuruldu [2]. Önemli bir not: Kanser ilaçlarının ayrı bir gümrük kodu yok. Monoklonal antikorların çoğu HS 300215 kodunda yer alıyor; ancak bu kod immünoloji ve nadir hastalık biyolojiklerini de kapsıyor. Bu nedenle 300215 yalnızca kaba bir üst sınır göstergesi olarak kullanıldı.',
@@ -1107,11 +1106,11 @@ const newPost24: Record<Lang, BlogText> = {
     'Mənbələr: [1] UN Comtrade, HS 30 üzrə idxal/ixrac məlumatları (idxalçı ölkələrin məlumatı; 2023–2025), comtradeplus.un.org, müraciət tarixi 15.10.2026. [2] İEİS (Türkiyə Əczaçılıq İstehsalçıları Birliyi), xarici ticarət təhlili, dekabr 2024 və dekabr 2025, ieis.org.tr. [3] IQVIA, FACTS from IQVIA – Eurasia, aprel 2026 (MAT 04/2026), iqvia.com. [4] Türkiyə Respublikası Ticarət Nazirliyi, Azərbaycan üzrə sektor hesabatı – əczaçılıq, ticaret.gov.tr. [5] Rajabova N.H., Suyunov N.D. Özbəkistan Respublikasında şişəleyhinə dərmanlara tələbatın təhlili və proqnozu. Vestnik Farmatsii. 2024;1(103):36-48. [6] Anhor.uz, Özbəkistanda onkoloji dərmanlara əlçatanlıq (Səhiyyə Nazirliyinin büdcə məlumatları), 2025. [7] ÜST, Noncommunicable Diseases Country Profiles 2018 (Qazaxıstan, Azərbaycan, Özbəkistan).',
   ] },
 };
-const newBlogEntries6: BlogEntry[] = [
+const newBlogEntries6: RawBlogEntry[] = [
   { id: 24, category: 'stats', date: '2026-10-15', readTime: '9', image: '/blog/24.jpg', t: newPost24 },
 ];
 
-const newPost25: Record<Lang, BlogText> = {
+const newPost25: PostTexts = {
   tr: { title: 'Özbekistan\'da ilaç kaydı 2026: tanıma yoluyla tescil rehberi', excerpt: 'Özbekistan\'da ilaç kaydı: WLA ve ML4 otoritelerinin onayladığı ilaçlara 60 günlük tanıma yolu, UP-137, UP-191 değişikliği ve 738 sayılı karar.', content: [
     'Kısa cevap — Özbekistan, 1 Ekim 2025\'ten bu yana DSÖ\'nün WHO Listed Authorities (WLA) listesindeki düzenleyici otoritelerce veya DSÖ Küresel Kıyaslama Aracı\'nda (GBT) 4. olgunluk düzeyine (ML4) sahip otoritelerce kayıtlı ilaçları tanıma (recognition) yoluyla tescil ediyor. Dayanak, 19 Ağustos 2025 tarihli UP-137 sayılı Cumhurbaşkanlığı Kararnamesi\'dir. Uygulama ayrıntıları, 24 Kasım 2025 tarihli 738 sayılı Bakanlar Kurulu Kararı ile onaylanan ve 26 Şubat 2026\'da yürürlüğe giren tescil yönetmeliğinde yer alıyor: tanıma yolunda inceleme süresi 60 gün, genel prosedürde ise 210 gün.',
     'Eylül 2026\'da ne değişti — 10 Eylül 2026 tarihli UP-191 sayılı Kararname (yürürlük: 16 Eylül 2026) esas olarak tıp ve eczacılık eğitimini düzenliyor; ancak Ek 4\'ündeki değişikliklerle UP-137\'nin 2(a) bendinden “bu Kararnamenin yürürlüğe girdiği tarihe kadar” ifadesini çıkardı. Böylece WLA otoritelerine dayalı tanıma, artık kararnamenin yürürlüğe girdiği 23 Ağustos 2025 tarihindeki listeyle sınırlı değil; bent doğrudan DSÖ\'nün WLA listesine atıf yapıyor. ML4 otoritelerine ilişkin 2(b) bendi değişmedi.',
@@ -1159,7 +1158,7 @@ const newPost25: Record<Lang, BlogText> = {
   ] },
 };
 
-const newPost26: Record<Lang, BlogText> = {
+const newPost26: PostTexts = {
   tr: { title: 'SK-Farmatsiya\'ya ilaç tedariki: Kazakistan alım kuralları 2026', excerpt: 'Kazakistan\'da SK-Farmatsiya ilaç alımı: yabancı üreticilerden fiyat teklifi usulü, 10 iş günü, apostilli belgeler, ihale teminatı ve uzun vadeli sözleşmeler.', content: [
     'Kısa cevap — Kazakistan\'da ücretsiz sağlık hizmetinin garanti kapsamı (GOBMP) ve zorunlu sosyal sağlık sigortası (OSMS) için ilaçlar, tek distribütör SK-Farmatsiya (SK-Pharmacia) tarafından merkezi olarak satın alınıyor. Usul, Sağlık Bakanı\'nın 7 Haziran 2023 tarihli ve 110 sayılı emriyle onaylanan Kurallar\'da (Adalet Bakanlığı kayıt no. 32733) düzenleniyor; güncel metin 2 Haziran 2026 tarihli ve 63 sayılı emirle yapılan değişiklikleri de içeriyor. Tek distribütör ihale, tek kaynak, Kazak ve yabancı üreticilerden doğrudan alım (fiyat teklifi talebi), BM kuruluşları üzerinden alım ve uzun vadeli tedarik sözleşmeleri yollarını kullanabiliyor; Kazakistan\'da yerleşik olmayan yabancı bir üretici doğrudan taraf olabiliyor.',
     'Üreticiden doğrudan alım — Kuralların 211. maddesine göre Kazak ve yabancı üreticilerden alım fiyat teklifi talebi yoluyla yapılıyor. SK-Farmatsiya ilanı kendi internet sitesinde yayımlıyor ve fiyat teklifleri ile belgeler için 10 iş günü süre tanıyor (md. 214). Komisyon belgeleri 20 iş günü içinde inceliyor (md. 217); en düşük fiyat teklifi kazanıyor, döviz cinsinden teklifler Ulusal Banka kuruyla tenge karşılığına çevriliyor. Bu usul sonuçsuz kalırsa tek distribütör ihaleye çıkıyor (md. 228).',
@@ -1207,7 +1206,7 @@ const newPost26: Record<Lang, BlogText> = {
   ] },
 };
 
-const newPost27: Record<Lang, BlogText> = {
+const newPost27: PostTexts = {
   tr: { title: 'EAEU GMP denetimi: Türk ilaç üreticileri için adım adım rehber', excerpt: 'EAEU GMP denetimi nasıl işler? Yabancı tesis başvurusu, 83 sayılı Karar süreleri, 3 yıllık GMP sertifikası, uzaktan denetim ve 2026\'daki yeni GMP kuralları.', content: [
     'Kısa cevap — Avrasya Ekonomik Birliği (EAEU) pazarında ilaç ruhsatı almak için üretim tesisinin Birlik İyi İmalat Uygulamaları Kuralları\'na (Avrasya Ekonomik Komisyonu Konseyi\'nin 3 Kasım 2016 tarihli 77 sayılı Kararı) uygunluğunun kanıtlanması gerekir. Türkiye gibi üçüncü ülkelerdeki tesisler için bu, bir üye devletin farmasötik denetim biriminin (inspektorat) yaptığı denetimle ve Birlik formatında GMP sertifikasıyla sağlanır. Usul, 3 Kasım 2016 tarihli 83 sayılı Kararla onaylanan Farmasötik Denetim Kuralları\'nda düzenlenir; kuralların yeni versiyonu 19 Ağustos 2022 tarihli 127 sayılı Kararla kabul edildi. 82 sayılı Karar denetim birimlerinin kalite sistemini, 91 sayılı Karar ortak denetimleri düzenler.',
     'Başvuru nasıl yapılır — Üretici, herhangi bir üye devletin farmasötik denetim birimine başvurabilir; bu birim resmi olarak reddederse başka bir üye devlete gidebilir (Kurallar md. 9). Ruhsat başvurusuyla bağlantılı denetimler, 78 sayılı Kararla onaylanan ruhsat kurallarına göre belirlenen üye devlete yapılır. AEK\'ye göre 2022 versiyonu denetimin ruhsat dosyasının sunulmasıyla paralel yürütülmesine imkân tanıyor. Denetim masrafları denetlenen kuruluş tarafından karşılanır (md. 4).',
@@ -1255,7 +1254,7 @@ const newPost27: Record<Lang, BlogText> = {
   ] },
 };
 
-const newPost28: Record<Lang, BlogText> = {
+const newPost28: PostTexts = {
   tr: { title: 'Türkiye\'nin PIC/S üyeliği: Türk GMP sertifikası yurt dışında geçer mi?', excerpt: 'TİTCK 1 Ocak 2018\'den beri PIC/S üyesi. Bu üyelik Türk GMP sertifikasına ne kazandırıyor, nerede yetmiyor? EAEU ve Özbekistan örnekleriyle ihracatçı rehberi.', content: [
     'Kısa cevap — Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK), 1 Ocak 2018\'de 52. katılımcı otorite olarak İlaç Denetim İşbirliği Planı\'na (PIC/S) tam üye oldu. Bu, TİTCK\'nın GMP denetim sisteminin PIC/S standartlarına göre değerlendirilip kabul edildiği anlamına gelir. Ancak Türk GMP sertifikalarının her ülkede otomatik olarak kabul edileceği anlamına gelmez: PIC/S kendisini bağlayıcı olmayan, gayriresmî bir işbirliği düzenlemesi olarak tanımlar ve bir ticaret anlaşması değildir.',
     'Üyelik süreci — TİTCK, 3 Mayıs 2013\'te resmî üyelik başvurusu yaptı. Şubat 2017\'de İrlanda, İsviçre, Yeni Zelanda, Arjantin ve Malezya\'dan gelen PIC/S müfettişleri TİTCK\'yı yerinde denetledi ve Türk müfettişlerinin ilaç tesislerinde yaptığı GMP denetimlerini gözlemledi. Karar Tayvan\'ın başkenti Taipei\'deki toplantıda açıklandı. TİTCK, PIC/S üyeliği kapsamında beşeri tıbbi ürün üretim yerlerine ait GMP sertifikası formatlarını da güncelledi (duyuru, 28.05.2018).',
@@ -1303,14 +1302,14 @@ const newPost28: Record<Lang, BlogText> = {
   ] },
 };
 
-const newBlogEntries7: BlogEntry[] = [
+const newBlogEntries7: RawBlogEntry[] = [
   { id: 25, category: 'regulations', date: '2026-10-28', readTime: '6', image: '/blog/25.jpg', t: newPost25 },
   { id: 26, category: 'regulations', date: '2026-10-27', readTime: '7', image: '/blog/26.jpg', t: newPost26 },
   { id: 27, category: 'regulations', date: '2026-10-26', readTime: '7', image: '/blog/27.jpg', t: newPost27 },
   { id: 28, category: 'trends', date: '2026-10-25', readTime: '6', image: '/blog/28.jpg', t: newPost28 },
 ];
 
-const newPost29: Record<Lang, BlogText> = {
+const newPost29: PostTexts = {
   tr: {
     title: 'Gen İlaç Azerbaycan\'da fabrika açtı: 113,9 milyon manatlık yatırım',
     excerpt: 'Gen İlaç ortaklığındaki Gen Pharma Caucasus, Bakü yakınındaki Pirallahı Sanayi Parkı\'nda yıllık 60 milyon kutu kapasiteli ilaç fabrikasını açtı.',
@@ -1378,11 +1377,11 @@ const newPost29: Record<Lang, BlogText> = {
   },
 };
 
-const newBlogEntries8: BlogEntry[] = [
+const newBlogEntries8: RawBlogEntry[] = [
   { id: 29, category: 'trends', date: '2026-10-28', readTime: '5', image: '/blog/29.jpg', t: newPost29 },
 ];
 
-const newPost30: Record<Lang, BlogText> = {
+const newPost30: PostTexts = {
   tr: {
     title: 'Tarihi geçmiş kanser ilaçları soruşturması: 11 ilde operasyon, 22 gözaltı',
     excerpt: 'Bakırköy Başsavcılığı soruşturmasında, ambalajı değiştirilip yeniden satıldığı iddia edilen tarihi geçmiş kanser ilaçları için 11 ilde 22 kişi gözaltına alındı.',
@@ -1450,11 +1449,11 @@ const newPost30: Record<Lang, BlogText> = {
   },
 };
 
-const newBlogEntries9: BlogEntry[] = [
+const newBlogEntries9: RawBlogEntry[] = [
   { id: 30, category: 'regulations', date: '2026-11-02', readTime: '5', image: '/blog/30.jpg', t: newPost30 },
 ];
 
-export const newBlogEntries: BlogEntry[] = [
+export const newBlogEntries: RawBlogEntry[] = [
   ...newBlogEntries9,
   ...newBlogEntries8,
   ...newBlogEntries7,

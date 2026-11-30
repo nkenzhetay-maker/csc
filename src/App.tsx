@@ -23,7 +23,7 @@ import BlogPostPage from './pages/BlogPostPage';
 import NotFound from './pages/NotFound';
 
 // Her dil için aynı sayfa ağacı: İngilizce kökte, diğerleri /tr, /ru, /kz, /az önekli.
-const PREFIXES = ['', 'tr', 'ru', 'kz', 'az'];
+const PREFIXES = ['', 'tr', 'ru', 'kz', 'az', 'ar'];
 
 function pageRoutes() {
   return (

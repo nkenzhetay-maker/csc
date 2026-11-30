@@ -18,11 +18,12 @@ const UI = {
   ru: { back: 'Все статьи', more: 'Другие статьи', min: 'мин чтения' },
   kz: { back: 'Барлық мақалалар', more: 'Басқа мақалалар', min: 'мин оқу' },
   az: { back: 'Bütün yazılar', more: 'Digər yazılar', min: 'dəq oxu' },
+  ar: { back: 'جميع المقالات', more: 'مقالات أخرى', min: 'دقائق قراءة' },
 } as const;
 
 // "Özet — metin" biçimindeki paragrafı başlık + metin olarak ayır
 const SECTION = /^(.{2,48}?)\s+[—–]\s+(.+)$/s;
-const isSources = (p: string) => /^(Kaynak|Kaynaklar|Source|Sources|References|Источник|Источники|Дереккөз|Дереккөздер|Mənbə|Mənbələr)\s*:/i.test(p);
+const isSources = (p: string) => /^(Kaynak|Kaynaklar|Source|Sources|References|Источник|Источники|Дереккөз|Дереккөздер|Mənbə|Mənbələr|المصدر|المصادر)\s*:/i.test(p);
 
 export default function BlogPostPage() {
   const { slug = '' } = useParams();

@@ -10,9 +10,12 @@ export interface BlogEntry {
   image: string;
   t: Record<Lang, BlogText>;
 }
+// Yazı metinleri dosyalarda 5 dilde tutulur; Arapça çeviriler blogAr.ts'te (id'ye göre) ve aşağıda birleştirilir.
+export type PostTexts = Record<Exclude<Lang, 'ar'>, BlogText>;
+export type RawBlogEntry = Omit<BlogEntry, 't'> & { t: PostTexts };
 
 /* 1) TÜRKİYE — İlaç Fiyatlandırması Avro Değeri (Karar 11031) */
-const trPricing: Record<Lang, BlogText> = {
+const trPricing: PostTexts = {
   tr: {
     title: 'Türkiye\'de İlaç Fiyatlandırmasında Avro Değeri Güncellendi (2026)',
     excerpt: '12 Mart 2026 tarihli ve 11031 sayılı Karar ile ilaç fiyatlandırmasında kullanılan avro değeri ve uyarlama katsayısı güncellendi. Ecza depoları ve ithalatçılar için doğrudan etkileri.',
@@ -66,7 +69,7 @@ const trPricing: Record<Lang, BlogText> = {
 };
 
 /* 2) TÜRKİYE — İyi Dağıtım Uygulamaları (GDP) Kılavuzu */
-const trGdp: Record<Lang, BlogText> = {
+const trGdp: PostTexts = {
   tr: {
     title: 'İyi Dağıtım Uygulamaları (GDP): İlaç Tedarik Zincirinin Temeli',
     excerpt: 'TİTCK\'nın İyi Dağıtım ve Muhafaza Uygulamaları Kılavuzu, ecza depolarının satın alma, saklama, dağıtım ve sevkiyat süreçlerini düzenliyor. Soğuk zincir ve kalite güvencesi.',
@@ -120,7 +123,7 @@ const trGdp: Record<Lang, BlogText> = {
 };
 
 /* 3) TÜRKİYE — İlaç Takip Sistemi (İTS) */
-const trIts: Record<Lang, BlogText> = {
+const trIts: PostTexts = {
   tr: {
     title: 'İlaç Takip Sistemi (İTS): Karekod ile Uçtan Uca İzlenebilirlik',
     excerpt: 'Türkiye\'de her ilaç kutusu karekod ile takip ediliyor. Ecza depoları, eczaneler ve ihracatçılar İTS\'ye kayıtlı olmak ve bildirim yapmak zorunda.',
@@ -174,7 +177,7 @@ const trIts: Record<Lang, BlogText> = {
 };
 
 /* 4) AZERBAYCAN — 345 Sayılı Karar (kayıt kuralları) */
-const azReg: Record<Lang, BlogText> = {
+const azReg: PostTexts = {
   tr: {
     title: 'Azerbaycan\'da İlaç Kaydında Yeni Kurallar: 345 Sayılı Karar',
     excerpt: 'Azerbaycan Bakanlar Kurulu\'nun 18 Temmuz 2024 tarihli 345 sayılı Kararı ilaç kayıt kurallarını yeniledi ve 2007 tarihli 108 sayılı kararı yürürlükten kaldırdı.',
@@ -228,7 +231,7 @@ const azReg: Record<Lang, BlogText> = {
 };
 
 /* 5) AZERBAYCAN — DVTIS izlenebilirlik / serileştirme */
-const azDvtis: Record<Lang, BlogText> = {
+const azDvtis: PostTexts = {
   tr: {
     title: 'Azerbaycan\'da İlaç Serileştirme ve İzlenebilirlik: DVTIS',
     excerpt: 'Azerbaycan, 1 Ocak 2024\'ten itibaren ilaçlarda zorunlu serileştirmeye geçti. DVTIS sistemi, üretim/ithalattan hastaya kadar gerçek zamanlı izleme sağlıyor.',
@@ -282,7 +285,7 @@ const azDvtis: Record<Lang, BlogText> = {
 };
 
 /* 6) KAZAKİSTAN / EAEU — Ortak İlaç Pazarı */
-const kzEaeu: Record<Lang, BlogText> = {
+const kzEaeu: PostTexts = {
   tr: {
     title: 'Avrasya Ekonomik Birliği Ortak İlaç Pazarı: 2025 Sonu Dönüm Noktası',
     excerpt: 'Kazakistan\'ın da üyesi olduğu EAEU\'de, ulusal kurallara göre kayıtlı ilaçların dosyalarını Birlik kurallarına uyumlu hale getirme süreci 31 Aralık 2025 ile kritik eşiğe ulaştı.',
@@ -335,7 +338,7 @@ const kzEaeu: Record<Lang, BlogText> = {
   },
 };
 
-export const baseBlogEntries: BlogEntry[] = [
+export const baseBlogEntries: RawBlogEntry[] = [
   { id: 1, category: 'regulations', date: '2026-06-15', readTime: '5', image: '/blog/1.jpg', t: trPricing },
   { id: 2, category: 'regulations', date: '2026-06-05', readTime: '5', image: '/blog/2.jpg', t: trGdp },
   { id: 3, category: 'regulations', date: '2026-05-28', readTime: '5', image: '/blog/3.jpg', t: trIts },
@@ -346,5 +349,7 @@ export const baseBlogEntries: BlogEntry[] = [
 
 // Yeni makaleler ayrı dosyada tutulur (blogNew.ts); en yeni tarih en üstte görünür.
 import { newBlogEntries } from './blogNew';
+import { blogAr } from './blogAr';
 export const blogEntries: BlogEntry[] = [...newBlogEntries, ...baseBlogEntries]
+  .map(b => ({ ...b, t: { ...b.t, ar: blogAr[b.id] ?? b.t.en } }))
   .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));

@@ -15,7 +15,7 @@ type Draft = Omit<Post, 'id' | 'icerik' | 'okuma_suresi'> & { id?: number; okuma
 
 const LANGS: { id: Lang; label: string }[] = [
   { id: 'tr', label: 'Türkçe' }, { id: 'en', label: 'English' }, { id: 'ru', label: 'Русский' },
-  { id: 'kz', label: 'Қазақша' }, { id: 'az', label: 'Azərbaycan' },
+  { id: 'kz', label: 'Қазақша' }, { id: 'az', label: 'Azərbaycan' }, { id: 'ar', label: 'العربية' },
 ];
 const KATEGORI: Record<Kategori, string> = { regulations: 'Mevzuat', stats: 'İstatistik', trends: 'Trendler' };
 const GORSELLER = ['/img-cat-ilac.jpg', '/img-cat-gida.jpg', '/img-cat-sarf.jpg', '/img-cat-bebek.jpg', '/img-cat-cihaz.jpg', '/img-cat-test.jpg'];

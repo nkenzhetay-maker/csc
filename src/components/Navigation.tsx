@@ -23,12 +23,13 @@ const preloadMap: Record<string, () => void> = {
   '/urunler': () => import('../pages/ProductsPage'),
 };
 
-const languages: { code: 'en' | 'tr' | 'ru' | 'kz' | 'az'; label: string; flag: string }[] = [
+const languages: { code: 'en' | 'tr' | 'ru' | 'kz' | 'az' | 'ar'; label: string; flag: string }[] = [
   { code: 'en', label: 'English', flag: 'EN' },
   { code: 'tr', label: 'Türkçe', flag: 'TR' },
   { code: 'ru', label: 'Русский', flag: 'RU' },
   { code: 'kz', label: 'Қазақша', flag: 'KZ' },
   { code: 'az', label: 'Azərbaycanca', flag: 'AZ' },
+  { code: 'ar', label: 'العربية', flag: 'AR' },
 ];
 
 export default function Navigation() {

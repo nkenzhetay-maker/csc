@@ -30,6 +30,13 @@
   --radius-inner: 12px;
 }
 
+/* Arapça: sağdan sola okunur; Latin yazı tipleri Arapça harf içermediği için IBM Plex Sans Arabic kullanılır. */
+html[lang='ar'] {
+  --font-display: 'IBM Plex Sans Arabic', 'Montserrat', sans-serif;
+  --font-body: 'IBM Plex Sans Arabic', 'Inter', sans-serif;
+}
+
+
 /* Base styles */
 html {
   scroll-behavior: auto;
