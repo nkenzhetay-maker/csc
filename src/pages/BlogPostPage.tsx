@@ -103,6 +103,20 @@ export default function BlogPostPage() {
 
         <div className="mt-8 space-y-5">
           {text.content.map((para, i) => {
+            // "## Başlık" ara başlık; "• madde" satırları (art arda) liste olarak gösterilir.
+            if (para.startsWith('## ')) {
+              return <h2 key={i} className="font-display font-bold text-[21px] text-[#0A5C8E] pt-3">{para.slice(3)}</h2>;
+            }
+            if (para.startsWith('• ')) {
+              if (text.content[i - 1]?.startsWith('• ')) return null;
+              const items: string[] = [];
+              for (let j = i; j < text.content.length && text.content[j].startsWith('• '); j++) items.push(text.content[j].slice(2));
+              return (
+                <ul key={i} className="list-disc ps-6 space-y-1.5 font-body text-[16px] text-[#3B4A5E] leading-relaxed">
+                  {items.map((it, k) => <li key={k}>{it}</li>)}
+                </ul>
+              );
+            }
             if (isSources(para)) {
               return <p key={i} className="font-body text-[13px] text-[#5A6A7E] leading-relaxed border-t border-[#D0D8E4] pt-5 break-words">{para}</p>;
             }

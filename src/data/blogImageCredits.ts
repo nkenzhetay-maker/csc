@@ -30,4 +30,12 @@ export const blogImageCredits: Record<number, { author: string; license: string;
   28: { author: 'Hey Paul from Sacramento, CA, USA', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Gas_Chromatography_Laboratory.jpg' },
   29: { author: 'BayAygun', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Pirallahi_k%C3%B6rp%C3%BCs%C3%BC.jpg' },
   30: { author: 'Epolk', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Vial_caps.jpg' },
+  31: { author: 'B.alotaby', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_(KAFD)_and_the_famous_Kingdom_Tower_.jpg' },
+  32: { author: 'Joseph Azrak', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Jeddah_Corniche_at_night.jpg' },
+  33: { author: 'FritzDaCat', license: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline_fron_Corniche_Rd.JPG' },
+  34: { author: 'Francisco Anzola from United States', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Kuwait_City_skyline_(39710595225).jpg' },
+  35: { author: 'P. Hughes', license: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:Doha_-_West_Bay_Skyline_02.jpg' },
+  36: { author: 'Bilal Sarwar', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Muttrah_Muscat_Oman_2011.jpg' },
+  37: { author: 'Matti Blume', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Haydarpasa,_Istanbul_(P1100301).jpg' },
+  38: { author: 'Martin Dörsch', license: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Container_ship_in_Koper_2013.jpg' },
 };
